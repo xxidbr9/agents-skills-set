@@ -26,6 +26,8 @@ This repository serves as:
 ```
 .
 ├── skills/
+│   ├── gamedev-content-creation/
+│   ├── gamedev-content-planner/
 │   ├── rust-axum-framework/
 │   │   └── skill.md
 │   └── ...
@@ -93,6 +95,21 @@ That repository provides:
 * Real-world Rust backend conventions
 
 The skill acts as a **knowledge interface**, while the framework repository acts as the **implementation reference**.
+
+---
+
+## Game Dev Content Skills
+
+Two skills that work together to promote a game with short vertical videos:
+
+* [`gamedev-content-creation`](./skills/gamedev-content-creation) makes the videos for Instagram Reels, YouTube Shorts and TikTok: idea, hook, script, ElevenLabs voice over in your own cloned voice, and editing in the Concat video editor
+* [`gamedev-content-planner`](./skills/gamedev-content-planner) plans the week: upload times for viewers in the United States shown in your own time zone, times to answer comments, and a message that sets up the reminders in Claude Duet
+
+Both run on Python 3. `gamedev-content-creation` also needs [Concat](https://concatenate.pages.dev/), `ffmpeg`, and an ElevenLabs account for voice over.
+
+```
+npx skills add xxidbr9/agents-skills-set --skill gamedev-content-creation gamedev-content-planner
+```
 
 ---
 
